@@ -1,6 +1,6 @@
 Date/Location: 1-April-2024 at 06.30 pm at NSU SAC7
 
-Start Time: 12.10 PM
+Start Time: 12.10 PM <br>
 End Time: 12.50 PM
 
 Attendance: Yeash Zuddan Ali(YZ), Jim Howlader(JH), Arafatul Hasan Sadoy(AHS), Sadman Basit(SB)
