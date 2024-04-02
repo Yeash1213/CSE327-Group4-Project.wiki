@@ -1,4 +1,4 @@
-Date/Location: 1-April-2024 at 06.30 pm at NSU SAC7
+Date/Location: 1-April-2024 at 12.10 PM at NSU SAC7
 
 Start Time: 12.10 PM <br>
 End Time: 12.50 PM
