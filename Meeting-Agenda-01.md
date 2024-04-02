@@ -1,6 +1,6 @@
 Date: 1-April-2024 at 12:10 pm
 
-Location: NSU SAC 7th floor## 
+Location: NSU SAC 7th floor
 
 ## Discussion About Tools
 <<===================>>
