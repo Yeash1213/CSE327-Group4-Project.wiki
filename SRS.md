@@ -1,21 +1,26 @@
 # Software Requirements Specification
 
-### for
+for
 
-#  CineTicket Mobile Application
+##   CineTicket Mobile Application
 
-### Prepared by
-.....................................................
-###  Yeash Zuddan Ali - 2111881642
-###  Jim Howlader - 2111536642
-###  Arafatul Hasan Sadoy - 2111337642
-###  Sadman Basit - 2011559642
-.....................................................
+ Prepared by<br>
+.....................................................<br>
 
-## North South University
-## Software Engineering (CSE - 327)
+  Yeash Zuddan Ali - 2111881642<br>
 
-### 7 April 2024
+  Jim Howlader - 2111536642<br>
+
+  Arafatul Hasan Sadoy - 2111337642<br>
+
+  Sadman Basit - 2011559642<br>
+.....................................................<br>
+
+North South University<br>
+
+Software Engineering (CSE - 327)<br>
+
+7 April 2024
 
 #  Chapter 1
 
