@@ -5,3 +5,9 @@ End Time: 1:15 PM
 
 Attendance: Yeash Zuddan Ali(YZ), Jim Howlader(JH), Arafatul Hasan Sadoy(AHS), Sadman Basit(SB)
 
+## Deciding Essentials
+* Complete use case diagram.
+* Each member will submit atleast one UI for our project.
+
+
+
