@@ -7,7 +7,8 @@ Attendance: Yeash Zuddan Ali(YZ), Jim Howlader(JH), Arafatul Hasan Sadoy(AHS), S
 
 ## Deciding Essentials
 * Complete use case diagram.
-* Each member will submit atleast one UI for our project.
+* Each member will submit at least one UI for our project.
+* Each member have to complete their part of extended use case.
 
 
 
