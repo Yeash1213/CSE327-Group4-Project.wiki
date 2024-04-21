@@ -58,13 +58,136 @@ Post Condition:
  1. Successful: Pre Booking complete. 
  2. Unsuccessful: Stay on the same page or show an error while completing the process.
 
+## Jim Howlader’s (2111536642) Part:
+### Use Case Name: Purchase Movie Ticket Online. 
+Actor: Customer
+***
+
+Description :
+1. View all shows' names ( old, new, upcoming) 
+2. Available Movies, Tickets.
+3. View Date and Time.
+***
+
+Exception :
+ 1. Required page not found. 
+ 2. Database error.
+***
+
+Pre Condition:
+1. Users can read and write in English.
+2. Users have devices that support internet service.
+3. Users have internet connection.
+4. Users should be familiar with browsing and can interact with mobile applications.
+***
+
+
+Post Condition: 
+1. Successful: Ticket purchasing complete. 
+2. Unsuccessful: Stay on the same page.
+### Use Case Name: Online Ticket Refund.
+Actor: Customer.
+***
+
+Description :
+  1. View refund policy. 
+  2. Terms and Conditions for ticket refunds.
+***
+
+Exception : 
+  1. Required page not found.
+  2. Database error. 
+***
+
+Pre Condition: 
+1. Users can read and write in English.
+2. Users have devices that support internet service.
+3. Users have an internet connection.
+4. Users should be familiar with browsing and can interact with mobile applications.
+***
+
+
+Post Condition: All terms and conditions for ticket refunds are showing.
+
+## Sadman Basit (2011559642) Part:
+### Use Case Name: Setting Movie Genre Preferences. 
+Actor: User 
+***
+
+Description: 
+1. User wants to indicate their interest in movie genres for personalized recommendations.
+1. User selects preferred genres from the provided list.
+***
+
+Exception: 
+1. Technical issues preventing access to genre preferences settings.
+1. App fails to save user's preferences due to server or connectivity issues.
+***
+
+Precondition:
+1. Users can read and write English.
+1. Users have devices that support internet service.
+1. Users have an internet connection.
+1. Users are familiar with browsing and can interact with mobile applications. 
+***
+
+
+Post Condition:
+***
+
+ Successful:
+1. User selects preferred genres.
+1. App confirms genre preferences.
+1. User starts receiving personalized recommendations aligned with selected genres.
+***
+
+Unsuccessful:
+1. User encounters technical issues accessing genre preferences settings.
+1. App fails to save user's preferences due to server or connectivity issues.
+
+
+### Use Case Name: Accessing Customer Support.
+Actor: User 
+***
+
+Description: 
+1. User expects 24/7 access to customer support through the app.
+1. User navigates to customer support section for assistance.
+
+Exception: 
+1. App's customer support section is inaccessible.
+1. User does not receive a timely response from customer support.
+ 
+Precondition:
+1. Users can read and write English.
+1. Users have devices that support internet service.
+1. Users have an internet connection.
+1. Users are familiar with browsing and can interact with mobile applications. 
+
+Post Condition:
+***
+
+Successful:
+1. User accesses customer support section.
+1. Clear information on reaching customer support provided.
+1. User receives timely response confirming receipt of inquiry and assistance.
+Unsuccessful:
+1. App's customer support section is inaccessible.
+1. User does not receive timely response from customer support.
+
+
+
 # Sequence Diagram
 ### Diagram By Yeash Zuddan Ali
 
 ![SD(Yeash) drawio](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/03f95ca2-d29b-4302-8c06-6725a21a5b2b)
 
+
 ### Diagram by Sadman Basit
 
 ![Sequence-Diagram-1](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/4c41037a-34a1-4fcf-bc37-1f43bb95b1dc)
 
+### Diagram By Jim Howlader
+
+![Sequence Diagram(jim howlader) drawio](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/dff06d2d-5344-455c-b078-ea46f9736bb5)
 
