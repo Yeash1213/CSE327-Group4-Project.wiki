@@ -270,3 +270,7 @@ Unsuccessful: show an error while completing the process.
 
 ![Sequence Diagram(jim howlader) drawio](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/dff06d2d-5344-455c-b078-ea46f9736bb5)
 
+### Diagram By Arafatul Hasan Sadoy
+![Digital_Ticket drawio_1](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/45c8dc0d-3825-4690-ab03-7066cc8f8458)
+
+
