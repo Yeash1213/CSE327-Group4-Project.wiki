@@ -125,10 +125,10 @@ Exception:
 ***
 
 Precondition:
-1. Users can read and write English.
+1. Users can read and write in English.
 1. Users have devices that support internet service.
 1. Users have an internet connection.
-1. Users are familiar with browsing and can interact with mobile applications. 
+1. Users should have familiar with browsing and can interact with mobile applications. 
 ***
 
 
@@ -159,10 +159,10 @@ Exception:
 1. User does not receive a timely response from customer support.
  
 Precondition:
-1. Users can read and write English.
+1. Users can read and write in English.
 1. Users have devices that support internet service.
 1. Users have an internet connection.
-1. Users are familiar with browsing and can interact with mobile applications. 
+1. Users should familiar with browsing and can interact with mobile applications. 
 
 Post Condition:
 ***
@@ -171,9 +171,88 @@ Successful:
 1. User accesses customer support section.
 1. Clear information on reaching customer support provided.
 1. User receives timely response confirming receipt of inquiry and assistance.
+***
+
 Unsuccessful:
 1. App's customer support section is inaccessible.
 1. User does not receive timely response from customer support.
+
+## Arafatul Hasan Sadoy (2111337642) Part:
+### Use Case: Digital Ticket Access
+
+***
+
+Actor: Customer
+
+***
+
+Description :
+
+1. After successfully purchasing a ticket or pre-booking, our application generates a digital ticket within the user’s account.
+2. This digital ticket contains crucial information, including the movie title, showtime, cinema location, and seat numbers.
+
+***
+
+Exception :
+
+1. Required page not found.
+1. Database Error.
+***
+
+Pre Condition:
+
+1. Users can read and write in English.
+1. Users have devices that support internet service.
+1. Users have internet connection.
+1. Users should familiar with browsing and can interact with mobile application.
+***
+
+Post Condition:
+
+***
+
+Successful: Congratulations! Your ticket purchase is complete. Here are the details:
+
+***
+
+
+Unsuccessful: Stay on the same page or show an error while completing the process.
+
+###  Use Case: Notification for Upcoming Movies
+
+Actor: Customer
+
+***
+
+Description :
+
+***
+
+Our application proactively notifies users about upcoming movies based on their preferences and interests. Users have the flexibility to customize their notification settings, enabling or disabling alerts for various movie-related updates within the app.
+
+***
+
+Exception :
+1. Required page not found.
+1. Database Error.
+***
+
+Pre Condition:
+
+1. Users can read and write in English.
+1. Users have devices that support internet service.
+1. Users have internet connection.
+1. Users should familiar with browsing and can interact with mobile application.
+***
+
+Post Condition:
+***
+
+
+Successful:  Notification sent.
+***
+
+Unsuccessful: show an error while completing the process.
 
 
 
