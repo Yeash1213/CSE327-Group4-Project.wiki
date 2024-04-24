@@ -200,9 +200,20 @@ CineTicket will be a mobile-based application accessible through a standard on a
 ### Confirmation:
 1. The user navigates to the app's customer support section and sees clear information about how to reach customer support representatives, including options for live chat, email, or phone support.
 1. After reaching out to customer support through their preferred method, the user receives a timely response confirming receipt of their inquiry and providing assistance or resolution to their issue.
+### 9.User Case: User Ratings and Reviews
+### User Story: As a registered user of CineTicket, I want to be able to rate and review movies I have watched so that I can share my opinions with others and make informed decisions about future movie selections.
+### Confirmation:
+1. Users can rate movies on a scale of 1 to 5 stars based on their viewing experience.
+1. Users have the option to write detailed reviews sharing their thoughts and experiences about the movie.
+1. The app displays the average rating and total number of reviews for each movie prominently in the movie details section.
 
 
-
+### 10.User Case: Wishlist
+### User Story: As a registered user of CineTicket, I want to create and manage a wishlist of upcoming or desired movies so that I can keep track of them and receive notifications or updates when they become available for booking or screening.
+### Confirmation:
+1. Users can easily add movies to their wishlist from the movie details page or search results, using a simple and intuitive interface.
+1. The wishlist functionality allows users to view their added movies, manage them by removing or marking as watched, and prioritize them based on their preferences.
+1. Notifications are sent to users when movies in their wishlist become available for pre-booking or screening, ensuring timely updates and engagement with desired content.
 
 
 
