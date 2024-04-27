@@ -253,7 +253,47 @@ Successful:  Notification sent.
 ***
 
 Unsuccessful: show an error while completing the process.
+##  MD Nabil Hasan(2012370642) part:
+### Use Case: Managing Wishlist
+Actor: Customer
+***
 
+Description:
+***
+
+* Adding Movies to Wishlist
+* Viewing and Managing Wishlist
+* Receiving Notifications
+Exception Handling:
+***
+
+* Required page not found
+* Database Error
+Pre-Condition:
+* User is logged into the app
+* User has added movies to their Wishlist
+* User's device has an active internet connection
+Post Condition:
+* Successful: User can manage their Wishlist and receive notifications seamlessly
+* Unsuccessful: App displays error messages but allows continued usage of other features
+### Use Case: Providing Movie Ratings and Reviews
+Actor: Customer
+***
+
+Description:
+* User selects the option to rate and review a movie
+* System displays a rating interface for the user to choose a star rating (1 to 5 stars)
+* User submits the star rating and optionally writes a detailed review
+* System updates the movie's average rating and adds the review to the list
+Exception Handling:
+1. Required page not found
+1. Database Error
+Pre-Condition:
+1. User is logged in and viewing the movie details.
+1. User's device has an active internet connection.
+Post Condition:
+* Successful: User's rating and review are added to the movie's details
+* Unsuccessful: User receives an error message if the submission fails
 
 
 # Sequence Diagram
