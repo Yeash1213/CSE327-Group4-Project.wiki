@@ -266,15 +266,21 @@ Description:
 * Adding Movies to Wishlist
 * Viewing and Managing Wishlist
 * Receiving Notifications
+***
+
 Exception Handling:
 ***
 
 * Required page not found
 * Database Error
+***
+
 Pre-Condition:
 * User is logged into the app
 * User has added movies to their Wishlist
 * User's device has an active internet connection
+***
+
 Post Condition:
 * Successful: User can manage their Wishlist and receive notifications seamlessly
 * Unsuccessful: App displays error messages but allows continued usage of other features
@@ -287,12 +293,18 @@ Description:
 * System displays a rating interface for the user to choose a star rating (1 to 5 stars)
 * User submits the star rating and optionally writes a detailed review
 * System updates the movie's average rating and adds the review to the list
+***
+
 Exception Handling:
 1. Required page not found
 1. Database Error
+***
+
 Pre-Condition:
 1. User is logged in and viewing the movie details.
 1. User's device has an active internet connection.
+***
+
 Post Condition:
 * Successful: User's rating and review are added to the movie's details
 * Unsuccessful: User receives an error message if the submission fails
@@ -312,7 +324,10 @@ Post Condition:
 
 ![Sequence Diagram(jim howlader) drawio](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/dff06d2d-5344-455c-b078-ea46f9736bb5)
 
+
 ### Diagram By Arafatul Hasan Sadoy
 ![Digital_Ticket drawio_1](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/45c8dc0d-3825-4690-ab03-7066cc8f8458)
 
+### Diagram By MD Nabil Hasan
+![nqkN55s](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/30564d4c-4925-4123-8527-8f486dcc53c8)
 
