@@ -23,3 +23,12 @@
 
 ### Customer Support
 ![438203902_273514849160869_372734072758740515_n](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/05c4980d-b891-472b-a223-4417139c81ea)
+
+### User Ratings and Reviews
+![CamScanner_05-21-2024_20](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/b4a4eca8-f927-46c7-aaa1-93cf23562d8a)
+
+### Watchlist 
+![CamScanner_05-21-2024_20](https://github.com/Yeash1213/CSE327-Group4-Project/assets/92265832/c19fbf48-0bd9-4966-95d2-1f632e567ac0)
+
+
+
